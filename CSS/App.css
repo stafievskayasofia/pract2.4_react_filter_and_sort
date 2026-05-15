@@ -1,0 +1,44 @@
+
+
+table{
+  border-collapse: collapse;
+}
+td, th {
+  border: 1px solid black;
+  padding: 5px;
+}
+th {
+  background-color: lightgray;
+}
+.show {
+  display: table-row;
+}
+
+.hide {
+  display: none;
+}
+.pag span {
+  padding: 2px;
+  padding-left: 10px;
+  padding-right: 10px;
+}
+
+.pag span.active {
+    color: #007bff;
+    font-weight: bold;
+    
+}
+
+.pag span:hover {
+  background-color: #007bff;
+  color: white;
+}
+
+.App {
+  margin-left: 20px;
+}
+
+
+button {
+  margin: 5px;
+}
